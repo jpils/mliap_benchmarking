@@ -7,7 +7,7 @@
 - MACE
 - UPET
 
-### MD Engines:
+## MD Engines:
 - LAMMPS
 - OpenMM
 
@@ -23,3 +23,20 @@
 - Accuracy w.r.t. DFT (E & F)
 - Training time
 - Inference time
+
+## Installation
+#### UPET
+```
+micromamba create -n upet
+micromamba activate upet
+```
+```
+pip install upet
+```
+```
+# for example with nompi
+conda install -c metatensor -c conda-forge "lammps-metatomic=*=*nompi*"
+
+# or with openmpi
+conda install -c metatensor -c conda-forge "lammps-metatomic=*=*openmpi*"
+```
